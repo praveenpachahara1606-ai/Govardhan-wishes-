@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Govardhan Puja 🙏</title>
+
+    <!-- Google Fonts for a traditional look -->
+    <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:wght@400;700&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tiro Devanagari Hindi', serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: #ff7e5f;
+            background: -webkit-linear-gradient(to top, #feb47b, #ff7e5f);
+            background: linear-gradient(to top, #feb47b, #ff7e5f);
+            padding: 20px;
+            overflow: hidden; /* Hides scrollbars from fireworks */
+        }
+
+        #fireworks-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            max-width: 420px;
+            width: 100%;
+            background: #fffaf0;
+            padding: 25px;
+            border-radius: 25px;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.2);
+            border: 3px solid #e67e22;
+            text-align: center;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            border: 2px solid #d35400;
+        }
+
+        h1 {
+            font-family: 'Tiro Devanagari Hindi', serif;
+            font-weight: 700;
+            color: #c0392b;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .sender {
+            font-size: 1.3rem;
+            color: #d35400;
+            font-weight: bold;
+            margin-bottom: 20px;
+            min-height: 30px;
+        }
+        
+        .sender strong {
+            color: #e67e22;
+        }
+
+        input {
+            width: 95%;
+            padding: 12px;
+            border: 2px solid #ff9933;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-family: 'Poppins', sans-serif;
+            outline: none;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        input:focus {
+            border-color: #e67e22;
+            box-shadow: 0 0 10px rgba(230, 126, 34, 0.5);
+        }
+
+        /* --- NEW BUTTON STYLE --- */
+        #generateBtn {
+            margin-top: 15px;
+            padding: 12px 20px;
+            font-size: 1.1rem;
+            color: white;
+            background: linear-gradient(45deg, #25D366, #128C7E); /* WhatsApp Gradient */
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+            transition: all 0.3s ease;
+            
+            /* To align icon and text */
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px; /* Space between icon and text */
+        }
+
+        #generateBtn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.5);
+        }
+
+        #generateBtn svg {
+            width: 24px;
+            height: 24px;
+        }
+        /* --- END OF NEW BUTTON STYLE --- */
+
+        .link-box {
+            margin-top: 20px;
+            background: #fef5e7;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px dashed #d35400;
+            word-break: break-all;
+            display: none;
+            animation: fadeIn 0.5s;
+        }
+
+        .link-box a {
+            color: #d35400;
+            font-weight: 600;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="fireworks-container"></div>
+
+    <div class="container">
+        <!-- यहाँ आपकी इमेज का नाम govardhan.gif सीधे लिखा गया है -->
+        <img src="govardhan.gif" alt="Govardhan Puja Animation">
+
+        <h1>🚩 शुभ गोवर्धन पूजा 🚩</h1>
+
+        <div id="senderText" class="sender"></div>
+
+        <input type="text" id="nameInput" placeholder="यहाँ अपना नाम लिखें">
+        <br>
+        
+        <!-- --- NEW WHATSAPP BUTTON --- -->
+        <button id="generateBtn">
+            <svg viewBox="0 0 24 24" fill="white" width="24px" height="24px"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.487 5.235 3.487 8.413 0 6.557-5.338 11.892-11.894 11.892-1.99 0-3.903-.52-5.613-1.476l-6.235 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 4.315 1.731 6.086l.001.004 4.919 3.325z"/></svg>
+            <span>WhatsApp पर शेयर करें</span>
+        </button>
+        <!-- --- END OF NEW BUTTON --- -->
+        
+        <div class="link-box" id="linkBox"></div>
+    </div>
+
+    <!-- JavaScript for Fireworks Effect -->
+    <script src="https://cdn.jsdelivr.net/npm/fireworks-js@2.10.2/dist/index.umd.js"></script>
+    
+    <!-- JavaScript for Greeting Logic and Sharing -->
+    <script>
+        // 1. Firecracker Effect Logic (Increased intensity)
+        const container = document.getElementById('fireworks-container');
+        const fireworks = new Fireworks.default(container, {
+            rocketsPoint: { min: 50, max: 50 },
+            hue: { min: 15, max: 50 },
+            // --- FIREWORKS ARE NOW 3X FASTER ---
+            delay: { min: 10, max: 20 }, 
+            lineWidth: { explosion: { min: 1, max: 4 } },
+            // --- MORE PARTICLES FOR BIGGER EXPLOSIONS ---
+            particles: 150,
+            explosion: 10,
+        });
+        fireworks.start();
+
+        // 2. Greeting Card and Sharing Logic
+        const params = new URLSearchParams(window.location.search);
+        const sender = params.get("from");
+
+        const senderText = document.getElementById("senderText");
+        const nameInput = document.getElementById("nameInput");
+        const generateBtn = document.getElementById("generateBtn");
+        const linkBox = document.getElementById("linkBox");
+
+        if (sender) {
+            senderText.innerHTML = `आपको <strong>${decodeURIComponent(sender)}</strong> की ओर से गोवर्धन पूजा की हार्दिक शुभकामनाएँ!`;
+        }
+        
+        function showLinkForCopying(url) {
+            linkBox.style.display = "block";
+            linkBox.innerHTML = `<strong>इस लिंक को कॉपी करके शेयर करें:</strong><br><a href="${url}" target="_blank">${url}</a>`;
+        }
+
+        generateBtn.addEventListener("click", async () => {
+            const name = nameInput.value.trim();
+            if (!name) {
+                alert("कृपया अपना नाम अवश्य लिखें!");
+                return;
+            }
+
+            const currentUrl = window.location.origin + window.location.pathname;
+            const newLink = `${currentUrl}?from=${encodeURIComponent(name)}`;
+            
+            const shareData = {
+                title: 'गोवर्धन पूजा की शुभकामनाएँ',
+                text: `🚩 ${name} की ओर से आपको गोवर्धन पूजा की हार्दिक शुभकामनाएँ!`,
+                url: newLink
+            };
+
+            if (navigator.share) {
+                try {
+                    await navigator.share(shareData);
+                } catch (err) {
+                    console.error('Share failed:', err.message);
+                    showLinkForCopying(newLink);
+                }
+            } else {
+                showLinkForCopying(newLink);
+            }
+        });
+    </script>
+
+</body>
+</html>
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'a1e7af4a6fcad4709ff33ebff2cc9b52',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/a1e7af4a6fcad4709ff33ebff2cc9b52/invoke.js"></script>
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'a1e7af4a6fcad4709ff33ebff2cc9b52',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/a1e7af4a6fcad4709ff33ebff2cc9b52/invoke.js"></script>
